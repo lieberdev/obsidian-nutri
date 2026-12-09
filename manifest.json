@@ -1,0 +1,9 @@
+{
+	"id": "obsidian-nutri",
+	"name": "Nutri Scanner",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.4",
+	"description": "Scan supermarket barcodes via camera or manual entry",
+	"author": "lieberdev",
+	"isDesktopOnly": false
+}

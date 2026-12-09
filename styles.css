@@ -1,0 +1,318 @@
+.nutri-scanner-modal .modal-content {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+.nutri-scan-hero {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 12px;
+	padding: 22px 16px;
+	border-radius: var(--radius-m);
+	background: var(--background-secondary);
+	border: 1.5px dashed var(--background-modifier-border);
+	transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.nutri-scan-hero.is-dragover {
+	border-color: var(--interactive-accent);
+	background: var(--background-modifier-hover);
+}
+
+.nutri-hero-actions {
+	display: flex;
+	gap: 8px;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.nutri-hero-btn {
+	font-weight: 600;
+	padding: 8px 18px;
+	height: auto;
+}
+
+.nutri-scan-status {
+	font-size: var(--font-ui-small);
+	color: var(--text-muted);
+	text-align: center;
+}
+
+.nutri-scan-status.is-error {
+	color: var(--text-error);
+}
+
+.nutri-hidden-file-input {
+	display: none;
+}
+
+.nutri-divider {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+}
+
+.nutri-divider::before,
+.nutri-divider::after {
+	content: '';
+	flex: 1;
+	height: 1px;
+	background: var(--background-modifier-border);
+}
+
+.nutri-barcode-form {
+	display: flex;
+	gap: 8px;
+}
+
+.nutri-barcode-input {
+	flex: 1;
+}
+
+.nutri-loading-box {
+	padding: 28px 16px;
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.nutri-loading-title {
+	font-weight: 600;
+	font-size: var(--font-ui-medium);
+}
+
+.nutri-loading-subtitle {
+	font-size: var(--font-ui-small);
+	color: var(--text-muted);
+}
+
+.nutri-bridge-url {
+	margin-top: 8px;
+	padding: 6px 10px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	word-break: break-all;
+	user-select: text;
+}
+
+.nutri-product-header {
+	padding: 12px 14px;
+	border-radius: var(--radius-m);
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.nutri-product-title-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.nutri-product-name {
+	margin: 0;
+	font-size: var(--font-ui-large);
+}
+
+.nutri-product-meta {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.nutri-score-badge {
+	font-size: var(--font-ui-smaller);
+	font-weight: 700;
+	padding: 2px 8px;
+	border-radius: var(--radius-s);
+	color: #fff;
+}
+
+.nutri-score-a {
+	background: #038141;
+}
+
+.nutri-score-b {
+	background: #85bb2f;
+}
+
+.nutri-score-c {
+	background: #d9a700;
+	color: #1a1a1a;
+}
+
+.nutri-score-d {
+	background: #ee8100;
+}
+
+.nutri-score-e {
+	background: #e63e11;
+}
+
+.nutri-grams-form {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.nutri-grams-input-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.nutri-grams-label {
+	font-weight: 600;
+	font-size: var(--font-ui-medium);
+}
+
+.nutri-grams-input {
+	width: 140px;
+	font-size: 1.15em;
+	font-weight: 600;
+	text-align: right;
+}
+
+.nutri-presets-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.nutri-preset-chip {
+	font-size: var(--font-ui-smaller);
+	padding: 4px 10px;
+	height: auto;
+}
+
+.nutri-preview-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	font-size: var(--font-ui-small);
+	font-weight: 600;
+}
+
+.nutri-preview-sub {
+	font-weight: 400;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.nutri-stats-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 8px;
+}
+
+@media (max-width: 520px) {
+	.nutri-stats-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+.nutri-stat-card {
+	padding: 8px 10px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.nutri-stat-card.is-highlight {
+	border-color: var(--interactive-accent);
+}
+
+.nutri-stat-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.nutri-stat-value {
+	font-size: var(--font-ui-medium);
+	font-weight: 700;
+}
+
+.nutri-stat-base {
+	font-size: 0.72rem;
+	color: var(--text-faint);
+}
+
+.nutri-actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+	flex-wrap: wrap;
+	margin-top: 4px;
+}
+
+.nutri-alert {
+	padding: 10px 12px;
+	border-radius: var(--radius-m);
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.nutri-alert-detail {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-error);
+}
+
+.nutri-alert-hint {
+	font-size: var(--font-ui-small);
+	color: var(--text-muted);
+}
+
+.nutri-manual-form {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.nutri-form-row-wide {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	gap: 8px;
+}
+
+.nutri-manual-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 8px;
+}
+
+.nutri-field {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.nutri-field label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.nutri-inline-error {
+	color: var(--text-error);
+	font-size: var(--font-ui-small);
+	min-height: 1em;
+}
